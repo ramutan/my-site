@@ -1,2 +1,2 @@
-# Igna-Web-System-and-Technologies-
+# Igna-WST
 Web System and Technologies
