@@ -6,3 +6,7 @@
   --card-bg: #ffffff;
   --text: #14213d;
 }
+
+* {
+    box-sizing: border-box;
+}
