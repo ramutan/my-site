@@ -124,3 +124,14 @@ fieldset {
     border: 2px solid var(--navy);
     border-radius: 6px;
 }
+
+legend {
+    padding: 0 0.5rem;
+    font-weight: bold;
+}
+
+fieldset label {
+    display: inline-block;
+    margin-right: 1.5rem;
+    font-weight: normal;
+}
