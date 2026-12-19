@@ -162,3 +162,10 @@ footer {
 footer p {
     margin: 0;
 }
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+    outline: 4px solid var(--blue);
+    outline-offset: 3px;
+}
