@@ -117,3 +117,10 @@ input[type="email"] {
     border-radius: 6px;
     font-size: 1rem;
 }
+
+fieldset {
+    margin: 1rem 0;
+    padding: 1rem;
+    border: 2px solid var(--navy);
+    border-radius: 6px;
+}
