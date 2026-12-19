@@ -53,3 +53,9 @@ header {
     color: #ffffff;
     border-bottom: 6px solid var(--yellow);
 }
+
+nav {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
