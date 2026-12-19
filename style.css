@@ -31,3 +31,9 @@ h1 {
     color: #ffffff;
     font-size: 2rem;
 }
+
+h2 {
+    margin-top: 0;
+    color: var(--navy);
+    font-size: 16rem;
+}
