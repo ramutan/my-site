@@ -41,3 +41,15 @@ h2 {
 a {
     color: var(--blue);
 }
+
+header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.5rem 2rem;
+    background-color: var(--navy);
+    color: #ffffff;
+    border-bottom: 6px solid var(--yellow);
+}
