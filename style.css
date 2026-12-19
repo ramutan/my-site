@@ -169,3 +169,7 @@ input:focus-visible {
     outline: 4px solid var(--blue);
     outline-offset: 3px;
 }
+
+header a:focus-visible {
+    outline-color: #ffffff;
+}
