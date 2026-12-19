@@ -68,3 +68,8 @@ nav a {
   text-decoration: none;
   border-radius: 999px;
 }
+
+nav a:hover {
+    background-color: #ffffff;
+    text-decoration: underline;
+}
