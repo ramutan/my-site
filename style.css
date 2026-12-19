@@ -79,3 +79,13 @@ main {
   margin: 0 auto;
   padding: 1rem;
 }
+
+section {
+    margin: 1.5rem 0;
+    padding: 1.5rem 2rem;
+    background-color: var(--card-bg);
+    border: 1px solid #c3d2f5;
+    border-left: 8px solid var(--yellow);
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+}
